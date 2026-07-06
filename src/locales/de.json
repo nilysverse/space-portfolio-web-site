@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "skills": "Fähigkeiten",
+    "projects": "Projekte",
+    "contact": "Kontakt",
+    "systems_active": "Systeme Aktiv",
+    "mission_control": "Missionskontrolle"
+  },
+  "home": {
+    "title_line1": "Über die Grenzen hinaus",
+    "title_line2": "Abheben",
+    "subtitle": "Ein kreativer Geist mit Leidenschaft für Luft- und Raumfahrt, der die Technologien der Zukunft baut.",
+    "btn_explore": "Entdecken",
+    "btn_mission": "Missionskontrollzentrum"
+  },
+  "contact": {
+    "status": "Systemstatus: ONLINE / BEREIT",
+    "direct_links": "Direkte Links",
+    "auth_required": "AUTORISIERUNG ERFORDERLICH: Flugzugangscode [ AERO-77X ] eingeben.",
+    "submit": "ÜBERTRAGUNG_STARTEN",
+    "access_granted": "ZUGRIFF_GEWÄHRT",
+    "awaiting_input": "Übertragungskanäle offen. Erwarte Eingabe...",
+    "name_placeholder": "Vor- und Nachname",
+    "email_placeholder": "E-Mail-Adresse",
+    "message_placeholder": "Ihre Nachricht...",
+    "send_btn": "SENDEN"
+  }
+}

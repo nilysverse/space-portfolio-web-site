@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "About Me",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact",
+    "systems_active": "Systems Active",
+    "mission_control": "Mission Control"
+  },
+  "home": {
+    "title_line1": "Beyond the Limits",
+    "title_line2": "Take Flight",
+    "subtitle": "I am a 2nd-year Computer Engineering student at Konya Food and Agriculture University. My mission is to build high-performance software architectures for the defense industry, aerospace technologies, and autonomous systems. Combining the power of algorithms with creative vision, I produce security and optimization-focused mission-critical digital solutions.",
+    "btn_explore": "Start Exploring",
+    "btn_mission": "Mission Control Center"
+  },
+  "contact": {
+    "status": "System Status: ONLINE / READY",
+    "direct_links": "Direct Links",
+    "auth_required": "AUTHORIZATION REQUIRED: Enter the flight access code [ AERO-77X ] to initialize transmission.",
+    "submit": "INITIALIZE_TRANSMISSION",
+    "access_granted": "ACCESS_GRANTED",
+    "awaiting_input": "Transmission channels open. Awaiting input...",
+    "name_placeholder": "Full Name",
+    "email_placeholder": "Email Address",
+    "message_placeholder": "Your Message...",
+    "send_btn": "SEND_TRANSMISSION"
+  }
+}

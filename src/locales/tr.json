@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim",
+    "systems_active": "Sistemler Aktif",
+    "mission_control": "Görev Kontrol"
+  },
+  "home": {
+    "title_line1": "Sınırların Ötesine",
+    "title_line2": "Uçuşa Geçin",
+    "subtitle": "Konya Gıda ve Tarım Üniversitesi'nde 2. sınıf Bilgisayar Mühendisliği öğrencisiyim. Misyonum; savunma sanayii, havacılık teknolojileri ve otonom sistemler için yüksek performanslı yazılım mimarileri inşa etmek. Algoritmaların gücünü yaratıcı vizyonla birleştirerek, güvenlik ve optimizasyon odaklı görev-kritik dijital çözümler üretiyorum.",
+    "btn_explore": "Keşfetmeye Başla",
+    "btn_mission": "Görev Kontrol Merkezi"
+  },
+  "contact": {
+    "status": "Sistem Durumu: ÇEVRİMİÇİ / HAZIR",
+    "direct_links": "Doğrudan Bağlantılar",
+    "auth_required": "YETKİLENDİRME GEREKLİ: İletişimi başlatmak için [ AERO-77X ] uçuş erişim kodunu girin.",
+    "submit": "BAĞLANTIYI_BAŞLAT",
+    "access_granted": "ERİŞİM_ONAYLANDI",
+    "awaiting_input": "İletişim kanalları açık. Girdi bekleniyor...",
+    "name_placeholder": "Adınız Soyadınız",
+    "email_placeholder": "E-Posta Adresiniz",
+    "message_placeholder": "Mesajınız...",
+    "send_btn": "GÖNDER"
+  }
+}
